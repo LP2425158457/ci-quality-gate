@@ -1,0 +1,22 @@
+{
+  "total": 100,
+  "passed": 96,
+  "failed": 4,
+  "pass_rate": 0.96,
+  "fatal_issues": 0,
+  "coverage_rate": 0.83,
+  "security_issues": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 2,
+    "Low": 5
+  },
+  "build_duration_seconds": 480,
+  "sonar_issues": {
+    "BLOCKER": 0,
+    "CRITICAL": 0,
+    "MAJOR": 3,
+    "MINOR": 12
+  },
+  "duplication_rate": 0.03
+}
